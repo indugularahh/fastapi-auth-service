@@ -1,0 +1,15 @@
+
+{
+  "app": {
+    "name": "fastapi-auth-service",
+    "port": 8000
+  },
+  "database": {
+    "url": "mysql+pymysql://root:rams1234@localhost:3306/auth_db"
+  },
+  "jwt": {
+    "secret": "dev-secret-key",
+    "algorithm": "HS256",
+    "expiry_minutes": 60
+  }
+}
